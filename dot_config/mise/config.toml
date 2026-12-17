@@ -5,13 +5,14 @@ not_found_auto_install = false
 paranoid = true
 
 [tools]
-codex = { version = "0.177.4", minimum_release_age = "0s" }
-hunk = "0.25.0"
+aws = "2.44.1"
+codex = { version = "0.178.0", minimum_release_age = "0s" }
+hunk = "0.26.0"
 neovim = "0.13.0"
 node = "24.16.0"
 "npm:@playwright/cli" = "0.1.26"
 python = "3.15.3"
 rust = { version = "1.100.1", profile = "default", components = "rust-analyzer", targets = "wasm32-unknown-unknown" }
-tree-sitter = "0.27.2"
+tree-sitter = "0.27.3"
 usage = "7.6.0"
 uv = { version = "0.13.15", minimum_release_age = "0s" }
